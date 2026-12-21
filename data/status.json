@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-21T00:07:11.279316-03:00",
+  "generated_at": "2026-12-21T00:11:16.477769-03:00",
   "location": {
     "city": "Três Rios",
     "state": "RJ",
@@ -23,7 +23,7 @@
         "reference_station": "Moura Brasil",
         "reference_distance_km": null,
         "bingen_status": "ok",
-        "bingen_age_hours": 0.6,
+        "bingen_age_hours": 0.7,
         "bingen_short_window": "24 h (substituto conservador)",
         "bingen_short_mm": null,
         "bingen_24h_mm": null,
@@ -71,7 +71,7 @@
           "official_at": "2026-12-17T07:55:31-03:00",
           "effective_at": "2026-12-17T07:55:31-03:00",
           "first_seen_at": "2026-12-17T07:56:27.369974-03:00",
-          "last_seen_at": "2026-12-21T00:07:11.279040-03:00",
+          "last_seen_at": "2026-12-21T00:11:16.477419-03:00",
           "historical": true
         },
         "cemaden_geological": {
@@ -81,7 +81,7 @@
           "official_at": "2026-12-20T14:27:39-03:00",
           "effective_at": "2026-12-20T14:27:39-03:00",
           "first_seen_at": "2026-12-20T14:41:14.570107-03:00",
-          "last_seen_at": "2026-12-21T00:07:11.279040-03:00",
+          "last_seen_at": "2026-12-21T00:11:16.477419-03:00",
           "historical": false
         }
       },
@@ -112,13 +112,13 @@
       "risk": "Moderado",
       "level": 3,
       "official_updated_at": "2026-12-20T14:27:39-03:00",
-      "age_hours": 9.6,
+      "age_hours": 9.7,
       "last_known_risk": "Moderado",
       "last_known_level": 3,
       "last_known_updated_at": "2026-12-20T14:27:39-03:00",
       "freshness_limit_hours": 24,
       "message": "Informação oficial dentro da janela de 24 h.",
-      "collected_at": "2026-12-21T00:06:11.328438-03:00",
+      "collected_at": "2026-12-21T00:10:29.749646-03:00",
       "url": "https://painelcemadenrj.defesacivil.rj.gov.br/monitoramento/v2/municipio/?action=1",
       "error": null
     },
@@ -129,13 +129,13 @@
       "risk": "Sem atualização oficial recente",
       "level": null,
       "official_updated_at": "2026-12-17T07:55:31-03:00",
-      "age_hours": 88.2,
+      "age_hours": 88.3,
       "last_known_risk": "Alto",
       "last_known_level": 4,
       "last_known_updated_at": "2026-12-17T07:55:31-03:00",
       "freshness_limit_hours": 24,
       "message": "Sem atualização oficial relevante nas últimas 24 h. Isso não significa ausência de risco.",
-      "collected_at": "2026-12-21T00:06:12.579182-03:00",
+      "collected_at": "2026-12-21T00:10:31.803235-03:00",
       "url": "https://painelcemadenrj.defesacivil.rj.gov.br/monitoramento/v2/municipio/?action=2",
       "error": null
     },
@@ -149,7 +149,7 @@
       "active_count": 0,
       "starts_at": null,
       "ends_at": null,
-      "collected_at": "2026-12-21T00:06:45.997230-03:00",
+      "collected_at": "2026-12-21T00:11:05.155976-03:00",
       "url": "https://apiprevmet3.inmet.gov.br/avisos/ativos",
       "error": null
     },
@@ -195,7 +195,7 @@
         "stage_hours": 24,
         "operational_signal_hours": 24
       },
-      "collected_at": "2026-12-21T00:06:47.498346-03:00",
+      "collected_at": "2026-12-21T00:11:06.789528-03:00",
       "url": "https://tresrios.rj.gov.br/secretaria-de-protecao-e-defesa-civil/",
       "latest_news": {
         "title": "Defesa Civil de Três Rios reforça orientação para cadastro em alertas meteorológicos pelo celular - Prefeitura Municipal - Três Rios",
@@ -232,7 +232,7 @@
       "type": "estação automática local"
     },
     "status": "unavailable",
-    "collected_at": "2026-12-21T00:06:13.820859-03:00",
+    "collected_at": "2026-12-21T00:10:32.507787-03:00",
     "url": "https://apitempo.inmet.gov.br/estacao/2026-12-20/2026-12-21/A625",
     "error": "https://apitempo.inmet.gov.br/estacao/2026-12-20/2026-12-21/A625 -> HTTP 204 sem conteúdo | https://apitempo.inmet.gov.br/estacao/dados/2026-12-21 -> 404 Client Error: Not Found for url: https://apitempo.inmet.gov.br/estacao/dados/2026-12-21 | https://apitempo.inmet.gov.br/estacao/dados/2026-12-20 -> 404 Client Error: Not Found for url: https://apitempo.inmet.gov.br/estacao/dados/2026-12-20"
   },
@@ -247,7 +247,7 @@
       "longitude": -43.2131388
     },
     "observed_at": "2026-12-21T00:00:00-03:00",
-    "age_hours": 0.1,
+    "age_hours": 0.2,
     "temperature_c": 25.1,
     "apparent_temperature_c": 31.2,
     "humidity_pct": 97.0,
@@ -257,7 +257,7 @@
     "wind_gust_kmh": 5.4,
     "weather_code": 51,
     "condition": "Garoa fraca",
-    "collected_at": "2026-12-21T00:06:16.211067-03:00",
+    "collected_at": "2026-12-21T00:10:35.015427-03:00",
     "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.1123187&longitude=-43.2131388&current=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Crain%2Cweather_code%2Cwind_speed_10m%2Cwind_gusts_10m&timezone=America%2FSao_Paulo",
     "message": "Referência complementar próxima ao HCNSC. Não substitui INMET, CEMADEN ou Defesa Civil para alertas oficiais.",
     "error": null
@@ -273,7 +273,7 @@
       "longitude": -43.2131388
     },
     "operational_radius_km": 5,
-    "grid_updated_at": "2026-12-21T00:06:16.353744-03:00",
+    "grid_updated_at": "2026-12-21T00:10:35.114954-03:00",
     "grid": [
       {
         "latitude": -22.179262,
@@ -919,21 +919,21 @@
       "status": "ok",
       "provider": "RainViewer",
       "host": "https://tilecache.rainviewer.com",
-      "path": "/v2/radar/a039300f1b2a",
-      "frame_time": "2026-12-21T00:00:00-03:00",
-      "generated_unix": 1797822324,
+      "path": "/v2/radar/01231ad2b9aa",
+      "frame_time": "2026-12-21T00:10:00-03:00",
+      "generated_unix": 1797822625,
       "tile_color_scheme": 2,
       "url": "https://api.rainviewer.com/public/weather-maps.json",
       "error": null
     },
-    "collected_at": "2026-12-21T00:06:16.353744-03:00",
+    "collected_at": "2026-12-21T00:10:35.114954-03:00",
     "message": "Mapa complementar. Alertas e níveis HCNSC permanecem baseados nas fontes oficiais integradas."
   },
   "pluviometers": {
     "provider": "CEMADEN",
     "status": "ok",
     "source_note": "Chuvas do Mapa Interativo do CEMADEN; horários em UTC convertidos para Brasília. Coordenadas vêm do próprio endpoint quando disponíveis, de cadastro GIS público ou do cadastro hidrometeorológico regional da Região Hidrográfica do Médio Paraíba (base Dez/2020), exclusivamente para distância ao HCNSC.",
-    "collected_at": "2026-12-21T00:06:17.008015-03:00",
+    "collected_at": "2026-12-21T00:10:35.719551-03:00",
     "url": "https://resources.cemaden.gov.br/graficos/interativo/getJson2.php?uf=RJ",
     "total_stations": 7,
     "recent_stations": 1,
@@ -965,7 +965,7 @@
       "distance_to_hcnsc_km": null,
       "raw_timestamp": "21/12/26 02:30",
       "observed_at": "2026-12-20T23:30:00-03:00",
-      "age_hours": 0.6,
+      "age_hours": 0.7,
       "last_mm": 0.0,
       "acc1h_mm": null,
       "acc3h_mm": null,
@@ -1011,7 +1011,7 @@
         "distance_to_hcnsc_km": null,
         "raw_timestamp": "20/12/26 13:10",
         "observed_at": "2026-12-20T10:10:00-03:00",
-        "age_hours": 13.9,
+        "age_hours": 14.0,
         "last_mm": 0.2,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1033,7 +1033,7 @@
         "distance_to_hcnsc_km": null,
         "raw_timestamp": "21/12/26 02:30",
         "observed_at": "2026-12-20T23:30:00-03:00",
-        "age_hours": 0.6,
+        "age_hours": 0.7,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1077,7 +1077,7 @@
         "distance_to_hcnsc_km": null,
         "raw_timestamp": "21/08/26 19:40",
         "observed_at": "2026-08-21T16:40:00-03:00",
-        "age_hours": 2911.4,
+        "age_hours": 2911.5,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1121,7 +1121,7 @@
         "distance_to_hcnsc_km": null,
         "raw_timestamp": "04/02/23 14:40",
         "observed_at": "2023-02-04T11:40:00-03:00",
-        "age_hours": 33972.4,
+        "age_hours": 33972.5,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1141,7 +1141,7 @@
     "status": "ok",
     "municipality_code": "3306008",
     "municipality": "Três Rios/RJ",
-    "collected_at": "2026-12-21T00:06:44.303610-03:00",
+    "collected_at": "2026-12-21T00:11:02.970380-03:00",
     "url": "https://apiprevmet3.inmet.gov.br/previsao/3306008",
     "days": [
       {
@@ -1523,7 +1523,7 @@
       "message": "Canal oficial da Rodovia do Aço consultado. Ausência de publicação identificada não equivale a garantia de tráfego livre.",
       "error": null
     },
-    "collected_at": "2026-12-21T00:06:48.308470-03:00",
+    "collected_at": "2026-12-21T00:11:07.464128-03:00",
     "message": "BR-040 e BR-393 consultadas em canais oficiais independentes. Fonte indisponível ou ausência de aviso não equivale a tráfego livre.",
     "error": null,
     "tresrios_weather": {
@@ -1547,7 +1547,7 @@
       "has_operational_notice": false,
       "phone": "(24) 2251-6950",
       "whatsapp": "(24) 9993-2649",
-      "collected_at": "2026-12-21T00:06:53.588024-03:00",
+      "collected_at": "2026-12-21T00:11:11.185342-03:00",
       "message": "Canal oficial do SAAETRI acessível. Acessibilidade do portal não prova continuidade do abastecimento no hospital.",
       "error": null
     },
@@ -1557,11 +1557,11 @@
       "url": "https://www.enel.com.br/pt/Canais.html",
       "phone": "0800 28 00 120",
       "whatsapp": "(21) 99601-9608",
-      "collected_at": "2026-12-21T00:06:53.588024-03:00",
+      "collected_at": "2026-12-21T00:11:11.185342-03:00",
       "message": "Canal oficial acessível. A situação específica da unidade consumidora deve ser confirmada pelos canais da Enel quando necessário.",
       "error": null
     },
-    "collected_at": "2026-12-21T00:06:53.588024-03:00"
+    "collected_at": "2026-12-21T00:11:11.185342-03:00"
   },
   "notifications": {
     "group_operational_email": {
