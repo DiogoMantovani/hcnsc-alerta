@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_seen_level": 1,
+  "last_seen_level": 2,
   "last_seen_context": "rain",
   "groups": {
     "operational": {
@@ -24,5 +24,5 @@
       "last_message_id": null
     }
   },
-  "updated_at": "2027-01-01T20:41:22.843120+00:00"
+  "updated_at": "2027-01-01T20:56:17.226462+00:00"
 }
